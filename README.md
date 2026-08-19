@@ -1,3 +1,5 @@
+
+
 #简单的微服务架构
 
 [普通版本](https://github.com/chw741852/microservice/tree/ordinary)
@@ -25,6 +27,10 @@
   * 配置了spring-cloud-bus,默认使用本地rabbitMQ;
   * 依赖mysql
    
+5. microservice-apigateway
+
+   网关服务，配置了@EnableSidecar，端口为10000
+
 ## 二、运行
 * mac环境
 ```
